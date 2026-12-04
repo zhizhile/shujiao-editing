@@ -1,5 +1,5 @@
 {
-  "version": "0.1.15-trial",
+  "version": "0.1.16",
   "scope": "Approved breath, simplified captions, single-layer emphasis, expression-held framing and native megaphone workflow",
   "entry": "SKILL.md",
   "catalog": "references/favorite-sounds.json",
@@ -187,8 +187,8 @@
       "executable": false
     },
     "SKILL.md": {
-      "sha256": "1214ced3ebe2930d6340c46efb79c1e1d36cb0ab3f021f035ca0c32165029908",
-      "bytes": 10024,
+      "sha256": "ac5e3a13d721fe510e2bc21fe7727c29978e3725b27e6ca49b74af653dd88e8b",
+      "bytes": 10385,
       "executable": false
     },
     "assets/starter/catalog.json": {
@@ -367,8 +367,8 @@
       "executable": false
     },
     "references/local-execution.md": {
-      "sha256": "60e5a094e11100e509aad26aba0e73fddff857bdc6116c5201dfbcaa3c269c95",
-      "bytes": 15553,
+      "sha256": "7d8f2af55b02d3d6af10436edb62d74834527587daa6eba6770dd936dca475ae",
+      "bytes": 15690,
       "executable": false
     },
     "references/old-draft-cases.md": {
@@ -377,8 +377,8 @@
       "executable": false
     },
     "references/performance-recipes.md": {
-      "sha256": "7b11244d0f515e6a715be5227dd0d3b75516d9565dc975b34a666ad73717c229",
-      "bytes": 10774,
+      "sha256": "b3c21fdee482c5de3a9575f05b2f5ea33ad94292e6099fb458ef0e2243156d10",
+      "bytes": 10890,
       "executable": false
     },
     "references/plan-format.md": {
@@ -442,8 +442,8 @@
       "executable": false
     },
     "references/visual-direction.md": {
-      "sha256": "2d44f95dcdcce52a61b3445e33ec2aecb6feca97f35ff4b4b4762f9f97ddb915",
-      "bytes": 2895,
+      "sha256": "b19076677b693124e6c6de591e1874afc5a704fd4cc1071a82e836db2fb4b207",
+      "bytes": 2927,
       "executable": false
     },
     "references/windows-execution.md": {
@@ -857,8 +857,8 @@
       "executable": false
     },
     "使用方法.txt": {
-      "sha256": "bddcd338c213832f7733f5842a46d5f2e0ecf48a1aa5000e99abe7dd0b6aa5b0",
-      "bytes": 3248,
+      "sha256": "02990fbc3ef1117362ed5272fcf7fbe1485b40f444c755b2438ea1faf3b8f115",
+      "bytes": 3328,
       "executable": false
     },
     "agents/openai.yaml": {
@@ -885,6 +885,11 @@
       "sha256": "e8e8737f8d9ec4f0a0fadb57c61646b0d5248862ee1df14f200a9ccf8a35976e",
       "bytes": 2992,
       "executable": false
+    },
+    "references/storyboard-review.md": {
+      "executable": false,
+      "bytes": 5671,
+      "sha256": "cd57700ffdc71697c8b52a45f4c07256e075e36002515e6823478357d83daea7"
     }
   },
   "source_package_preserved": true,
@@ -904,5 +909,7 @@
     "picture_text_voice_effects_unchanged": true,
     "fresh_jianying_account_tested": false,
     "actual_agent_listening": false
-  }
+  },
+  "baseline_version": "0.1.15-trial",
+  "storyboard_review_status": "用户已确认并启用分镜与人物、带声短样、分段审片流程；新增流程尚待真实项目验证。"
 }
