@@ -1,0 +1,44 @@
+{
+  "version": "v0.1.6-local.1 + baseline-rhythm-20261019.9-final-signal",
+  "runtime": {
+    "python": "64-bit Python 3.10–3.12 for portable preparation; core scripts use standard library where possible",
+    "desktop": "Current user installed Jianying; actual desktop control must be available in Codex",
+    "mac": "Bundled ARM64 tools; documented tested platform Apple Silicon macOS26 Jianying11.6.0",
+    "windows": "Experimental route; real Windows short-draft playback verification remains required"
+  },
+  "bundled": {
+    "native_tools": [
+      "decode_audio",
+      "media_probe",
+      "transcribe_words",
+      "extract_frames",
+      "audio_levels",
+      "jycat",
+      "jywrite"
+    ],
+    "native_sources": "scripts/*.swift, *.m, *.cc, build scripts",
+    "windows_draft_codec": "scripts/vendor/jianying_codec with source and licence files",
+    "fonts": "assets/starter/fonts; OFL notices under assets/starter/licenses",
+    "optional_nondefault_sounds": "Existing CC0 starter sounds with included licence notices; no private/platform collection audio"
+  },
+  "external_dependencies": {
+    "mac_system": "AVFoundation/Speech and system frameworks; jycat/jywrite load installed Jianying libvideoeditor.dylib via @rpath; not bundled",
+    "rebuild_only_if_needed": "Xcode command-line tools matching local SDK; prefer bundled binaries",
+    "portable_pinned_requirements": [
+      "av==16.0.1",
+      "numpy==1.26.4",
+      "Pillow==12.0.0",
+      "faster-whisper==1.2.1",
+      "huggingface-hub==0.36.0",
+      "requests==2.32.5"
+    ],
+    "local_speech_models": "Whisper base on Mac fallback, small on Windows; downloaded only if needed; models not bundled",
+    "UI_tools": "Provided by current Codex environment, not this Skill"
+  },
+  "policy": {
+    "fees_allowed": false,
+    "audio_upload_allowed": false,
+    "installed_model_audio_input_required_for_name_selection": false,
+    "paid_API_required": false
+  }
+}

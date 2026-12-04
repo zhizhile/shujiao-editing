@@ -1,0 +1,5 @@
+Unmodified draft_codec.py and draft_crypto.py from aoguai/pyJianYingDraft.
+Source: https://github.com/aoguai/pyJianYingDraft/tree/69cee12ae3f7442416df16acdf368ae574764811
+Author: aoguai and upstream contributors.
+License: Apache-2.0 (see LICENSE).
+No Jianying binaries are distributed.

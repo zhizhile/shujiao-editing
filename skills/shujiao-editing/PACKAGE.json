@@ -1,0 +1,908 @@
+{
+  "version": "0.1.15-trial",
+  "scope": "Approved breath, simplified captions, single-layer emphasis, expression-held framing and native megaphone workflow",
+  "entry": "SKILL.md",
+  "catalog": "references/favorite-sounds.json",
+  "catalog_count": 193,
+  "listened_count": 0,
+  "historical_public_lookup_trials": 5,
+  "source_files_unchanged_from_candidate": false,
+  "full_edit_validation": "Independent raw-source Mac Jianying trial: 194.166667 seconds, 132 ordinary captions, 29 single-layer emphasis captions, 2 native megaphone ranges; saved/reopened and user accepted. Native voice effect adoption and save normalization then verified against those saved artifacts without changing the draft.",
+  "manifest_excludes_itself": true,
+  "changes": {
+    "sfx_density": {
+      "count_unit": "complete spoken sentence, not caption or cut count",
+      "seek_after_sentences": 3,
+      "max_consecutive_sentences_without_cue": 3,
+      "seconds_based_gate_removed": true,
+      "policies": [
+        "standard",
+        "sparse",
+        "none"
+      ],
+      "default_policy": "standard"
+    },
+    "caption_phrases": {
+      "semantic_candidates_not_character_limit": true,
+      "replace_not_cumulative": true,
+      "recognition_timing_not_equal_slices": true
+    },
+    "punchline_linked": {
+      "semantic_review_required": true,
+      "empty_or_declined_candidates_allowed": true,
+      "relative_to_normal_framing": true,
+      "minimum_relative_shrink": 0.2,
+      "linked_sound_and_restore": true,
+      "compose_and_assemble_checks": true,
+      "saved_readback_check": "draft_io install --plan, or candidate adjacent .punchline-plan.json",
+      "protected_cuts_original_voice_captions": true
+    },
+    "final_breath_signal": {
+      "final_cut_fps_pcm_receipt_binding": true,
+      "all_final_takes_and_joins": true,
+      "punctuation_not_phoneme": true,
+      "per_candidate_keep_or_unresolved": true,
+      "unresolved_blocks_delivery": true,
+      "packaging_splits_reuse_same_source_coverage": true,
+      "native_write_readback_coverage_check": true
+    },
+    "reliability": {
+      "explicit_fps_all_cut_consumers": true,
+      "assemble_fps_mismatch_rejected": true,
+      "caption_end_insert_bounds": true,
+      "untimed_captions_not_silently_dropped": true,
+      "source_aware_overlay_sound_retiming": true,
+      "linked_punchline_preserved": true
+    },
+    "breath_closure": {
+      "source_range_evidence_coverage": true,
+      "all_join_sides_and_short_peak_residuals": true,
+      "post_edit_invalidation_and_rescan": true,
+      "failed_scan_preserves_edit_not_old_approval": true,
+      "formal_gate_requires_normal_speed_listening_record": true,
+      "native_omitted_zero_start": true,
+      "signal_does_not_prove_listening": true
+    },
+    "pending_preview": {
+      "explicit_api_cli_build_and_install": true,
+      "default_formal_requires_signal_and_listening": true,
+      "source_fps_pcm_bindings_unchanged": true,
+      "pending_locations_preserved": true,
+      "native_record_checked_before_save_and_after_readback": true,
+      "formal_cli_requires_native_readback_record": true,
+      "preview_never_formal_by_label": true
+    },
+    "external_review_persistence": {
+      "schema_version": 2,
+      "project_folder_id_and_native_file_set": true,
+      "content_and_main_track_identity": true,
+      "frame_normalized_cuts_fps_and_speech_audio": true,
+      "inline_native_hint_optional_but_conflicts_rejected": true,
+      "explicit_committed_external_required": true,
+      "current_pcm_scan_decisions_and_mode_revalidated": true,
+      "pending_journal_blocks_verification": true,
+      "backup_and_rollback_native_and_external": true,
+      "concurrent_edits_not_overwritten": true,
+      "formal_requires_resolved_and_normal_speed_listening": true,
+      "native_ui_roundtrip_this_candidate": false
+    },
+    "unified_workflow": {
+      "complete_edit_by_default": true,
+      "mg_explicit_extra_prompt_only": true,
+      "director_feature_removed": true,
+      "preserve_latest_user_edits": true
+    },
+    "decision_trace": {
+      "stage": "planned",
+      "quality_certified": false,
+      "item_and_join_pause_mapping": true,
+      "selection_pattern_diagnostics": true,
+      "declined_candidate_visibility": true,
+      "no_new_aesthetic_or_quantity_gate": true
+    },
+    "pending_punchline_track": {
+      "recognized_names": [
+        "原素材 · 独立选段",
+        "待审预览 · 气口未验收"
+      ],
+      "unique_track_requirement_retained": true,
+      "all_structure_and_review_checks_retained": true
+    },
+    "breath_only": {
+      "scope_supported": true,
+      "phrase_and_edge_organization": "scripts/breath_plan.py",
+      "fixed_video_cuts_bundled": false,
+      "approved_rules_unchanged": true
+    },
+    "simplified_captions": {
+      "natural_spoken_phrases": true,
+      "cumulative_and_preference_harvesting_instructions_removed": true,
+      "breath_and_captions_scope": true,
+      "tested_candidate_unchanged": true
+    },
+    "single_layer_emphasis": {
+      "one_text_per_title": true,
+      "native_navy_shadow": true,
+      "scene_duration_independent_of_caption_end": true,
+      "same_framing_no_extra_split": true
+    },
+    "punchline_megaphone": {
+      "instruction_added": true,
+      "native_ui_path": "音频/声音效果/扩音器",
+      "validation": "Two saved native effect ranges checked; generalized pending-record adoption in package"
+    },
+    "spoken_sound_usage": {
+      "entries": 86,
+      "favorite_name_rechecked": 86,
+      "individual_conditions_preserved": true,
+      "negative_and_positive_correct_answer_kept_separate": true,
+      "max_repetition_preference": "尽量同一音效不出现三次",
+      "water_drop_clarification": "也是表达转折的",
+      "actual_agent_listening": false,
+      "cute_includes_slight_pride": true
+    },
+    "sound_only_revision": {
+      "tool": "scripts/replace_sounds.py",
+      "preserve_picture_text_voice_effects": true,
+      "saved_reopened_verified": true
+    },
+    "compatibility_precheck": {
+      "date": "2026-10-22",
+      "scope": "Documentation only: actual app version and build, environment-bound short trial, stop on explicit read rejection"
+    },
+    "upgrade_prompt": {
+      "ordinary_prompt": "cancel_or_later",
+      "draft_requires_upgrade": "stop_and_explain",
+      "no_automatic_upgrade": true,
+      "live_popup_validation": false
+    },
+    "short_trial_diagnosis": {
+      "scope": "Documentation only: distinguish missing media from external references; check native reopened text and exact saved file before attributing failure to app compatibility",
+      "student_machine_issue_resolved": false
+    },
+    "caption_input_commit": {
+      "scope": "Documentation only: use actual keyboard input or paste, exit text editing, save and reopen the same draft and timeline, then verify readback",
+      "evidence": "User-supplied student report: direct accessibility assignment showed temporary text without committing; actual paste and leaving the editor persisted the edit",
+      "new_local_edit_trial": false
+    },
+    "native_ui_fallback": {
+      "date": "2026-11-04",
+      "app_version": "11.7.0",
+      "trim_split_two_clips": true,
+      "chinese_text_edit": true,
+      "save_close_reopen": true,
+      "playback_reached_end": true,
+      "duration_seconds": 6,
+      "external_read": "rejected; not fixed",
+      "full_edit_tested": false,
+      "audio_listening": false,
+      "elapsed_minutes_approx": 5.5,
+      "speed_comparison": "not measured against batch workflow"
+    }
+  },
+  "files": {
+    "DEPENDENCIES.json": {
+      "sha256": "de313b8ed74ab0b209cdd479d1b06b554db687fdcada86b03bc3a03658a2a19b",
+      "bytes": 1941,
+      "executable": false
+    },
+    "SKILL.md": {
+      "sha256": "1214ced3ebe2930d6340c46efb79c1e1d36cb0ab3f021f035ca0c32165029908",
+      "bytes": 10024,
+      "executable": false
+    },
+    "assets/starter/catalog.json": {
+      "sha256": "4a54a74711f5c9b553c68ca8f4722140acb2c3bebe405dbdecec26074a47bdb3",
+      "bytes": 14987,
+      "executable": false
+    },
+    "assets/starter/fonts/SmileySans-Oblique.ttf": {
+      "sha256": "b447d7e781f08bc95c4c9f23ba71ed2b8ebb639aa7184485c71c4ca5afcd25c4",
+      "bytes": 2629764,
+      "executable": false
+    },
+    "assets/starter/fonts/SourceHanSansCN-Regular.otf": {
+      "sha256": "e2bc8a2e7f37474b774fff8db758681ece40bb6947a90d571bce9dd60671a8e4",
+      "bytes": 8429224,
+      "executable": false
+    },
+    "assets/starter/licenses/SmileySans-OFL.txt": {
+      "sha256": "9401f4050f1b66c26b6ccdc8b0e14a3c1cc37aac122eda84386f25854a9bec72",
+      "bytes": 4422,
+      "executable": false
+    },
+    "assets/starter/licenses/SourceHanSans-OFL.txt": {
+      "sha256": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+      "bytes": 4463,
+      "executable": false
+    },
+    "assets/starter/licenses/digital-CC0.txt": {
+      "sha256": "654d24e000d1c3b2a1d2264151f49e273e8a26d24e26e9bffc2aeb48cea93815",
+      "bytes": 482,
+      "executable": false
+    },
+    "assets/starter/licenses/kenney-interface-CC0.txt": {
+      "sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "bytes": 574,
+      "executable": false
+    },
+    "assets/starter/licenses/ui-CC0.txt": {
+      "sha256": "4f88ab3c885c87874834441a0d009cea8942f57461d7b870be65cf4e31362073",
+      "bytes": 479,
+      "executable": false
+    },
+    "assets/starter/preview.html": {
+      "sha256": "7147df42830b01ccdb074eaee3626aa7b8febafb84f910390e5f7db61724233d",
+      "bytes": 6534,
+      "executable": false
+    },
+    "assets/starter/sounds/digital-lowDown.wav": {
+      "sha256": "8fc0af9b4e4e74d1e520906f260303ea6be98c66a0e476dfa7064659cdd066f1",
+      "bytes": 74996,
+      "executable": false
+    },
+    "assets/starter/sounds/digital-powerUp3.wav": {
+      "sha256": "e088d5863f1febb63c45aaeeb2ab3e91f781a32e781d6adcf1937858dcddd30b",
+      "bytes": 110386,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-back_001.wav": {
+      "sha256": "628708f6a3fb5d551f58c8778d001d67c8e19d988d41e664619e1715a16862fb",
+      "bytes": 5898,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-bong_001.wav": {
+      "sha256": "e384116c611144de703e9ddc2478915e45686ae959670b87ad95935600cd772f",
+      "bytes": 11558,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-close_001.wav": {
+      "sha256": "2af38b72bce68df741a7c13eeb9765ec6bf6b908219076fc2247983c40595a87",
+      "bytes": 13976,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-confirmation_002.wav": {
+      "sha256": "68a4bdf64a3837be5a1787077bdc52459c420608bc67a5f579a8831e269bf4af",
+      "bytes": 51788,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-drop_003.wav": {
+      "sha256": "afc6e993d3622943b85289ff4cb236d7873feb874a30297cfe1d3ae556e85243",
+      "bytes": 36176,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-error_003.wav": {
+      "sha256": "6cc069080b0b18887e654a23a2a1c1a13221a468fe62d287cf749f43ea826f32",
+      "bytes": 102472,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-glass_002.wav": {
+      "sha256": "9923a722b3704e0e7224e45e19ef8fe6e0d6af6bd2497d5b9440aec2067e201b",
+      "bytes": 11794,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-maximize_002.wav": {
+      "sha256": "0207eb012b39f1f62fa23f7ef8663ade73af7f04815c6016f8fbc1b4d30e0a11",
+      "bytes": 24564,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-minimize_003.wav": {
+      "sha256": "9faadd9156839e810be757105e67149304a4204029385f2af547f53e63552cf5",
+      "bytes": 20382,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-open_001.wav": {
+      "sha256": "26edc073c141aee6b6f576115ae40dfb46e4a10e42a5395156cb4ea64e81481b",
+      "bytes": 13976,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-pluck_001.wav": {
+      "sha256": "545e2e84ad3f427d3fb21a329578e4efbc18739bceeac730229ce37d82eea499",
+      "bytes": 19148,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-question_001.wav": {
+      "sha256": "5a67bd7e19868f74727bc67eb4022a7b4b436d235257d6171fb894fb1fe855f3",
+      "bytes": 47150,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-question_003.wav": {
+      "sha256": "ba1e4dda34b0355c95f9705d6e6ebb9c18241771ea5d4122fd5c3e4b3123f46b",
+      "bytes": 31684,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-scratch_001.wav": {
+      "sha256": "845bcb545ed039912f171714e34931f9de50ff8ef9456128026b5900fa6b9067",
+      "bytes": 13418,
+      "executable": false
+    },
+    "assets/starter/sounds/kenney-interface-switch_002.wav": {
+      "sha256": "d8a211348c4359614060c082ddb8b23608f0bc38ada9962c7e3aa04986633c83",
+      "bytes": 116788,
+      "executable": false
+    },
+    "assets/starter/sounds/ui-click1.wav": {
+      "sha256": "3565d440c3516955d70bd2cec626ca5019732ceebb83e3ee420bba2e5ce64aed",
+      "bytes": 17500,
+      "executable": false
+    },
+    "references/breath-cuts.md": {
+      "sha256": "024f1e80f38bb475b9f9b3667c692091f4efdaa76076b911ac2af9985d07fd48",
+      "bytes": 2037,
+      "executable": false
+    },
+    "references/caption-composition.md": {
+      "sha256": "d94c767d36d6a1cf26873485b5d81723462f7482485b848437f69124bc8cda43",
+      "bytes": 3350,
+      "executable": false
+    },
+    "references/compatibility.md": {
+      "sha256": "476218dd5427b44d1fa7ae69533a3474b08e39d03f6dce22791ab9f3871eb58b",
+      "bytes": 7657,
+      "executable": false
+    },
+    "references/course-evidence.md": {
+      "sha256": "81198d08856baf45ad89d39da7016a6f680cfb478e7f5579128fae3578ecc180",
+      "bytes": 5317,
+      "executable": false
+    },
+    "references/decision-trace.md": {
+      "sha256": "c5f2e05be3ec6c9341ef0617e5ac46115ab889cfa89ac823cc7404e00c343ea9",
+      "bytes": 2345,
+      "executable": false
+    },
+    "references/existing-edits.md": {
+      "sha256": "a5eb7287c657596ce9bbd77fe0836a4034313e3d2bd0b3aede41049284661122",
+      "bytes": 2796,
+      "executable": false
+    },
+    "references/favorite-sound-names.md": {
+      "sha256": "348b692aa3609dabadfbed0861f08c4c2fa81ac03c9d9d0b0a117ba0169b1029",
+      "bytes": 11818,
+      "executable": false
+    },
+    "references/judgment.md": {
+      "sha256": "43127c6ae4d04978085eb462e5979672457571deca29f048c8a0af812e7779e7",
+      "bytes": 1356,
+      "executable": false
+    },
+    "references/local-execution.md": {
+      "sha256": "60e5a094e11100e509aad26aba0e73fddff857bdc6116c5201dfbcaa3c269c95",
+      "bytes": 15553,
+      "executable": false
+    },
+    "references/old-draft-cases.md": {
+      "sha256": "f85c20890a38bf97c79a46a1b70dc3569d3dac81ad6bd63c11c6cc86b41814b9",
+      "bytes": 11022,
+      "executable": false
+    },
+    "references/performance-recipes.md": {
+      "sha256": "7b11244d0f515e6a715be5227dd0d3b75516d9565dc975b34a666ad73717c229",
+      "bytes": 10774,
+      "executable": false
+    },
+    "references/plan-format.md": {
+      "sha256": "74423b7a35a8d2bbd474a156db8be9e7f4669c6de43d86327396f829de418593",
+      "bytes": 8149,
+      "executable": false
+    },
+    "references/quality-and-delivery.md": {
+      "sha256": "7debfc9575381e36fc856eadf287e33495c80b2ec6511cbad43e75f9570c63c3",
+      "bytes": 2794,
+      "executable": false
+    },
+    "references/favorite-sounds.json": {
+      "sha256": "ac6605c38963e8313bd9d1980ae9e364264e335b6dab6c6c81d72a9afdab6628",
+      "bytes": 260400,
+      "executable": false
+    },
+    "references/favorite-sounds.md": {
+      "sha256": "1bc7c5f6e3d1b57ca42c8c9dc07ef287aceb51b53dab81c85c99d09269463e41",
+      "bytes": 4241,
+      "executable": false
+    },
+    "references/sound-usage.md": {
+      "sha256": "87d9b60dfe0e7dbc7d6fc58fe0c27c2e513b09d73023f748ee4a79728d5d8562",
+      "bytes": 21148,
+      "executable": false
+    },
+    "references/rhythm-and-sound.md": {
+      "sha256": "c1863e82dfdb7b5e756f4e384193f80c66f24fa35261aa691669633cf92cb257",
+      "bytes": 5112,
+      "executable": false
+    },
+    "references/sound-selection.md": {
+      "sha256": "cb7c21f7b133b554cc0f70c2aafa0ff03d8e065aacae4abf1077f9e43262d532",
+      "bytes": 6459,
+      "executable": false
+    },
+    "references/source-settings.md": {
+      "sha256": "e74853caf5cb972b2be9129cc38db2a2a632478c5d57f583916b84884d276ea2",
+      "bytes": 6169,
+      "executable": false
+    },
+    "references/starter-assets.md": {
+      "sha256": "edbc0bc6ffdb035dbd68e12b520989b39d25feb742c2d58bb984c1641813bd87",
+      "bytes": 3169,
+      "executable": false
+    },
+    "references/style-palette.md": {
+      "sha256": "dcb95bef4ddd55d35af585cb4b2d4d3db0f04d61391cbe27a1e89355f2468f9d",
+      "bytes": 8539,
+      "executable": false
+    },
+    "references/ui-execution.md": {
+      "sha256": "ba15336cf347a92de24a0da436bd053bbc94d5feffd9b42e7d03495f663e26f5",
+      "bytes": 3387,
+      "executable": false
+    },
+    "references/user-context-and-materials.md": {
+      "sha256": "8025e517603238b0e222da539d1821e0a49f2bc89e97d3586b25af07d2aa4560",
+      "bytes": 3810,
+      "executable": false
+    },
+    "references/visual-direction.md": {
+      "sha256": "2d44f95dcdcce52a61b3445e33ec2aecb6feca97f35ff4b4b4762f9f97ddb915",
+      "bytes": 2895,
+      "executable": false
+    },
+    "references/windows-execution.md": {
+      "sha256": "d26cf5af1d7a4b9e5c365d93eb6998024ab0829929dfa4e8fc3631d64fd8ecbd",
+      "bytes": 8816,
+      "executable": false
+    },
+    "scripts/align_captions.py": {
+      "sha256": "1f23e4027b1c1d23d5286de31c4582a9982c04c9777eec017172cf7932d97961",
+      "bytes": 3326,
+      "executable": false
+    },
+    "scripts/analyze_media.py": {
+      "sha256": "e052505ea970935621e394381a238ccf7af3527143df63a585d4518c951a8b38",
+      "bytes": 11007,
+      "executable": false
+    },
+    "scripts/apply_cuts.py": {
+      "sha256": "d428d0634a1c0894c8f72dde62e900a2935002a0b549fe895afc64d8809f45c5",
+      "bytes": 7722,
+      "executable": false
+    },
+    "scripts/assemble.py": {
+      "sha256": "3e233577211087b779399809ddee51de27be656a795e10e329ed79c28e850c61",
+      "bytes": 14524,
+      "executable": false
+    },
+    "scripts/audio_levels": {
+      "sha256": "e2401819fc70ef117a050ab27827358ed56289322ac3c3ce3fac44ebf6198210",
+      "bytes": 88944,
+      "executable": false
+    },
+    "scripts/audio_levels.swift": {
+      "sha256": "4baad797bc4368b2f7047579973be1653876b5f2568877866b0a590372a02680",
+      "bytes": 3990,
+      "executable": false
+    },
+    "scripts/audit_breaths.py": {
+      "sha256": "e1f7b8d89d0ac81781a6ef83284fa84ce016dcd67705d0cf3eb82c8fccc79f9e",
+      "bytes": 6814,
+      "executable": false
+    },
+    "scripts/breath_plan.py": {
+      "sha256": "f14fd36c0a61140a58a5d11b6256e46c8869312e8508f6d247a6b04a46400903",
+      "bytes": 4632,
+      "executable": false
+    },
+    "scripts/breath_review.py": {
+      "sha256": "3e5da795818d6da21f363b5cbea1278b2a22b36e7aa49a788fae9dcdbc880ff3",
+      "bytes": 15981,
+      "executable": false
+    },
+    "scripts/build_jytools.sh": {
+      "sha256": "85f56ef7e23c820878e5e04e8c395772b572e632b977842f514d64a6a862b390",
+      "bytes": 508,
+      "executable": false
+    },
+    "scripts/caption_phrases.py": {
+      "sha256": "2f51d004149a82413811e3f415b03c4eac4fd11429c5da6f9484fa1ad025ca96",
+      "bytes": 4168,
+      "executable": false
+    },
+    "scripts/check_cut_audio.py": {
+      "sha256": "048638cb6222d67bdf5862b7f9ca205dca1b450fd8fcef3a1705f3ed2e99f222",
+      "bytes": 2391,
+      "executable": false
+    },
+    "scripts/compose_beats.py": {
+      "sha256": "d5a1c6eb4ee88e530b3980150ad69fac1e5b6079fd630e0b4a90c1d9822d1fea",
+      "bytes": 9748,
+      "executable": false
+    },
+    "scripts/contact_sheet.swift": {
+      "sha256": "e0e3149f806a575e68f13b23f4e5df875fa279bd12aff345e50e80ca8aa2f757",
+      "bytes": 1052,
+      "executable": false
+    },
+    "scripts/decision_trace.py": {
+      "sha256": "a8cfa80f52be91639f700b0403dd0eef8694fd4b6ff052f7ed28b70de35f2445",
+      "bytes": 7446,
+      "executable": false
+    },
+    "scripts/decode_audio": {
+      "sha256": "acfb45153c1faa6f768ff22a0285461ec7b65b407881540453f00329eea0e92c",
+      "bytes": 55024,
+      "executable": false
+    },
+    "scripts/decode_audio.m": {
+      "sha256": "419f3f5fa34e0c0ff6d76f8e941438f77a7fa73a3c6c4aa6defb1cf9298ca07b",
+      "bytes": 5891,
+      "executable": false
+    },
+    "scripts/draft_io.py": {
+      "sha256": "6247dc1ce0e753330e087ed6495556f40ba040cd948528ce03c82160be5773de",
+      "bytes": 10211,
+      "executable": false
+    },
+    "scripts/draft_windows.py": {
+      "sha256": "f957f06d97e3884f9b84e712683a969647ef15ffd0a570cd12bab9917ba62092",
+      "bytes": 12072,
+      "executable": false
+    },
+    "scripts/draw_shapes.swift": {
+      "sha256": "6a291a40fd248388cfca8e58de883f4d578e9c3e80fba0562b05af8454ec2095",
+      "bytes": 1571,
+      "executable": false
+    },
+    "scripts/extract_frames": {
+      "sha256": "221d1468c8ee8c11b085a51acd139200a08596cffda8774cdd61a496bf3f71f7",
+      "bytes": 67408,
+      "executable": false
+    },
+    "scripts/extract_frames.swift": {
+      "sha256": "e2c11d9259f613d5ded56bb3e1efdd7659425617eb804f7f008a625e12188a60",
+      "bytes": 1244,
+      "executable": false
+    },
+    "scripts/jycat": {
+      "sha256": "7fc3f5f802f8863b78a9b72a2a5da2e260812a1be884b67a465b0918af9b5fc7",
+      "bytes": 38744,
+      "executable": false
+    },
+    "scripts/jycat.cc": {
+      "sha256": "0b139b68d0b3dc7df14a3d8628ebc98572e400bf30bc8ddc9d19200b638280f2",
+      "bytes": 2797,
+      "executable": false
+    },
+    "scripts/jywrite": {
+      "sha256": "89580b1de2d7531fe037e6897c1f5550b1cfa24465ec6482ab90d5f88508d3b7",
+      "bytes": 44872,
+      "executable": false
+    },
+    "scripts/jywrite.cc": {
+      "sha256": "e41c8dcdacee42c6f6b2be491bfcba4ec7b2c569386a76c233e392e0a35f0480",
+      "bytes": 5284,
+      "executable": false
+    },
+    "scripts/jywrite_verify.sh": {
+      "sha256": "56ac64e84b99926b7cc76176205c3388f09632172f23dc13fb5b2952dc6ca358",
+      "bytes": 1943,
+      "executable": false
+    },
+    "scripts/layout_captions.py": {
+      "sha256": "36b4453a4773ffdca35e3c05d2ba8799cef9bb6d46be148ccf6453135c48b3ef",
+      "bytes": 2377,
+      "executable": false
+    },
+    "scripts/media_probe": {
+      "sha256": "b424a2889fe65433f96524f419ddcfcb4f1283a1815407348aeac600498f627c",
+      "bytes": 85648,
+      "executable": false
+    },
+    "scripts/media_probe.swift": {
+      "sha256": "58c6b3310cbd8dc1c00fea5f071f7f3e5d48ef5bac358e6359ef6ba513654621",
+      "bytes": 1143,
+      "executable": false
+    },
+    "scripts/media_settings.py": {
+      "sha256": "31bbfbabcaed0061e189d2154006447310b53fd544d4cd512c4993c703be6615",
+      "bytes": 4914,
+      "executable": false
+    },
+    "scripts/native_voice_effects.py": {
+      "sha256": "f342edec9cdcf2cd8c7c5b5194c60246283f78262462fba94f598c324595f352",
+      "bytes": 3711,
+      "executable": false
+    },
+    "scripts/portable_media.py": {
+      "sha256": "8c7bab5f2d1b4dde38a0e154b76196e433162f3a267dec42f1ff160ef388294f",
+      "bytes": 10919,
+      "executable": false
+    },
+    "scripts/portable_visuals.py": {
+      "sha256": "de4b9da308e2049e77578438f5713316507be01eab459b0f84feb3239005df11",
+      "bytes": 3320,
+      "executable": false
+    },
+    "scripts/preflight.py": {
+      "sha256": "45408cb6c84c96936185e80d7cb8c2bfa620a15b6874441a11655f0f9622a190",
+      "bytes": 3987,
+      "executable": false
+    },
+    "scripts/prepare.sh": {
+      "sha256": "e5b478f6c96552ed15905276c54f623699b77a6dce7280cc4043d03b8b5bab69",
+      "bytes": 1193,
+      "executable": false
+    },
+    "scripts/prepare_assets.py": {
+      "sha256": "79f70e65ed45bbd3a25475c7c13f4f1aa9c0fc87f8807cdfda8c9e6335f778b0",
+      "bytes": 2026,
+      "executable": false
+    },
+    "scripts/punchline_events.py": {
+      "sha256": "6b243742aec5de2a0f204f20252cbd592e54c5da28e6a03b898199451dd4e7a4",
+      "bytes": 12692,
+      "executable": false
+    },
+    "scripts/replace_sounds.py": {
+      "sha256": "6a7c18afc4ea7590fd174778f56053e6b3d6937eb11f96669f9f9a47698ee3c9",
+      "bytes": 2963,
+      "executable": false
+    },
+    "scripts/requirements-windows.txt": {
+      "sha256": "bd8bb1c5de9ccc70bbd9e197425f861f842eb372e95f843ff78560aee5d14c33",
+      "bytes": 103,
+      "executable": false
+    },
+    "scripts/review_storage.py": {
+      "sha256": "0a26881b3cb91978ecc986f7661832903abcc3d9d49100ca2cc72ce89c4e8a75",
+      "bytes": 9073,
+      "executable": false
+    },
+    "scripts/select_takes.py": {
+      "sha256": "bcb63fe5ef9d473671545a0097627156d1abef6e20326bf716ba2f637add347e",
+      "bytes": 639,
+      "executable": false
+    },
+    "scripts/setup_portable.py": {
+      "sha256": "9853f35557282255cb410c895da68906ab1448c05cbd7ddf54016a365f0fe73c",
+      "bytes": 2698,
+      "executable": false
+    },
+    "scripts/sound_density.py": {
+      "sha256": "55b56c650849707f912f56f019b403fc9077dc5243661a517c246237eeb1d390",
+      "bytes": 9713,
+      "executable": false
+    },
+    "scripts/sound_inventory.py": {
+      "sha256": "7c6d4bc75ea6ee3f821ce6a4d7917f848a8875c766be4d82834115c07fb65abf",
+      "bytes": 1770,
+      "executable": false
+    },
+    "scripts/sound_preview.py": {
+      "sha256": "005ed919351b8c5ce8c805fc434f9b58f0cd7ac9dad05e70b3cd8008a6f773ba",
+      "bytes": 4529,
+      "executable": false
+    },
+    "scripts/sound_review.py": {
+      "sha256": "2f6f5d3cef462ea493d443e81627a199c1fad9a8e446ec3fcd73e58db8cb3471",
+      "bytes": 5691,
+      "executable": false
+    },
+    "scripts/test_analyze_media.py": {
+      "sha256": "e7706f7374684e5432f5b7f374c485ade49fc2b3b37fc590bfb6f34bfe3fbe5d",
+      "bytes": 3088,
+      "executable": false
+    },
+    "scripts/test_assemble.py": {
+      "sha256": "3197dc3057b8e9c5862ca99f5fc002e3120902425480105f4e63810f5763aa3d",
+      "bytes": 5174,
+      "executable": false
+    },
+    "scripts/test_audit_breaths.py": {
+      "sha256": "52aca7d18a4244780ed1a3e00e393113b476cf906e2c2536a2c22b807cafd883",
+      "bytes": 1666,
+      "executable": false
+    },
+    "scripts/test_breath_closure.py": {
+      "sha256": "88b8db693e565aa186de5d13f62857a43744d2e70413f13a6a9726401158fc4f",
+      "bytes": 7212,
+      "executable": false
+    },
+    "scripts/test_breath_only_scope.py": {
+      "sha256": "e777d226357db42886f3c2be500c3782730a092b6eebf29a2e195ec0e7d73358",
+      "bytes": 2064,
+      "executable": false
+    },
+    "scripts/test_breath_plan.py": {
+      "sha256": "3c10a761cf9f3f994098f6952524a7f60ce09c0b8994f46037297d24e8e4dee6",
+      "bytes": 1969,
+      "executable": false
+    },
+    "scripts/test_caption_phrases.py": {
+      "sha256": "1f096889489c405fb30ea494f767845d68def7db27456db2f9ada48aefe354cb",
+      "bytes": 4081,
+      "executable": false
+    },
+    "scripts/test_compatibility.py": {
+      "sha256": "e9adc2319ee291df13eca81b4f73c521cefb98407ecce2a4b9514346953d6759",
+      "bytes": 5035,
+      "executable": false
+    },
+    "scripts/test_compose_beats.py": {
+      "sha256": "f5f31def66e8d354a16c5680d5367dd0605b730a4661034d1572456c101d289e",
+      "bytes": 5992,
+      "executable": false
+    },
+    "scripts/test_decision_trace.py": {
+      "sha256": "e61af6a41ca868a19e98e88ea78f65c37177995f620d413f6a880d039ab1aa0c",
+      "bytes": 5569,
+      "executable": false
+    },
+    "scripts/test_external_fixtures.py": {
+      "sha256": "a54eb8dc9ba451e0cebcdc6c4d1c893b86ff5d9b714790bc4bcf322620c12129",
+      "bytes": 768,
+      "executable": false
+    },
+    "scripts/test_final_breaths.py": {
+      "sha256": "bbf3a6dee11fc9aea54b632ffd90a2737aeb8a4cbc6fd0f83f68ea77f6a4afa3",
+      "bytes": 10163,
+      "executable": false
+    },
+    "scripts/test_media_settings.py": {
+      "sha256": "db27fbfa8f669e1bd5b5e108b03c36bef76fcd46990ab9ad122844d5194d7d53",
+      "bytes": 3513,
+      "executable": false
+    },
+    "scripts/test_native_voice_effects.py": {
+      "sha256": "6085e91bdab946b25904750d197d09cc6d224bc63ed79f2cc9f668923ac2e674",
+      "bytes": 2072,
+      "executable": false
+    },
+    "scripts/test_pending_preview.py": {
+      "sha256": "daca6610edac48ba7cdeebb412a091bd58aec6ba0a0284349eb41ca8d5a88847",
+      "bytes": 13389,
+      "executable": false
+    },
+    "scripts/test_portable_media.py": {
+      "sha256": "7a41f1846aa163872250fd4193361746dd6e7169712165b062921151e03d5aba",
+      "bytes": 4241,
+      "executable": false
+    },
+    "scripts/test_prepare_assets.py": {
+      "sha256": "0b37f849a0ca1cdc75d3bcd2426c739ad7a43f33556e76e78f4f4b5074f14028",
+      "bytes": 3052,
+      "executable": false
+    },
+    "scripts/test_punchline_events.py": {
+      "sha256": "374d6c514e871928274ae4ef970e8d5e0839edc9d51b219eccfa8ad76accb3b9",
+      "bytes": 11047,
+      "executable": false
+    },
+    "scripts/test_replace_sounds.py": {
+      "sha256": "3108ac8b64cc969debf6e46fb59225014edbcea7667e2bba7977222a59533a5e",
+      "bytes": 3355,
+      "executable": false
+    },
+    "scripts/test_review_persistence.py": {
+      "sha256": "51ed32ddf3a1cecb0bc73f430a5cf8a64d1b7ed2cfe7692288d3855a0a4c667c",
+      "bytes": 15376,
+      "executable": false
+    },
+    "scripts/test_setup_portable.py": {
+      "sha256": "4149c775afd5aa8bbdce00e2d1c9766a1a8d65f7d3983d4b24deb431e22fd520",
+      "bytes": 2151,
+      "executable": false
+    },
+    "scripts/test_sound_density.py": {
+      "sha256": "8dfebf1a719228297e00fa05dbca3a609076cdf781c3c6bdf816b9450d87bd54",
+      "bytes": 5031,
+      "executable": false
+    },
+    "scripts/test_sound_review.py": {
+      "sha256": "ea7d42cf7f10ebd4c372424d5a08aabaae14393473c52c726d2ebda09b9c84f8",
+      "bytes": 5382,
+      "executable": false
+    },
+    "scripts/test_windows_bridge.py": {
+      "sha256": "1d024f87a11174b579f2a055076f83c85793d7c135267373415fe4e43d23460e",
+      "bytes": 5149,
+      "executable": false
+    },
+    "scripts/transcribe_words": {
+      "sha256": "502e7b3cd86ebfc90ecf045e37fc8a0c1c31c6140a6857a4765a19bb7339416e",
+      "bytes": 94400,
+      "executable": false
+    },
+    "scripts/transcribe_words.swift": {
+      "sha256": "1e794e8f805dde9c32100b9a7c9ce30cc2f684eae570aed678b6a4355d98cd9a",
+      "bytes": 1656,
+      "executable": false
+    },
+    "scripts/vendor/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "executable": false
+    },
+    "scripts/vendor/jianying_codec/LICENSE": {
+      "sha256": "9af641c7e07bf3c8ed51406b24f8853d04a71c84d6a973626edb303b754de2ce",
+      "bytes": 11364,
+      "executable": false
+    },
+    "scripts/vendor/jianying_codec/SOURCE.txt": {
+      "sha256": "36271b3a897d6b343e7c6c0f28f378b8a6fe3031bc30ea62a067bbae5380de8b",
+      "bytes": 286,
+      "executable": false
+    },
+    "scripts/vendor/jianying_codec/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "executable": false
+    },
+    "scripts/vendor/jianying_codec/draft_codec.py": {
+      "sha256": "0524f8917439be5957be80bcf4d8fda28be215fe9dccb80dd9bf35707bfa35ca",
+      "bytes": 7978,
+      "executable": false
+    },
+    "scripts/vendor/jianying_codec/draft_crypto.py": {
+      "sha256": "cb25e39fd7edafab12175712e7b4e78ca32411625f23ee38cc211c0067fd545a",
+      "bytes": 18230,
+      "executable": false
+    },
+    "scripts/wave_sheet.swift": {
+      "sha256": "cd406ca06d8786aa05a48d3f7dd5f1f1cc142e1d1564a2c6754818d2bcf867b9",
+      "bytes": 1618,
+      "executable": false
+    },
+    "scripts/waveform.py": {
+      "sha256": "c48d218728d3c3c10dbea445bddd2ff1e7c38fa237da12aae4ff68b4c6581fa2",
+      "bytes": 299,
+      "executable": false
+    },
+    "使用方法.txt": {
+      "sha256": "bddcd338c213832f7733f5842a46d5f2e0ecf48a1aa5000e99abe7dd0b6aa5b0",
+      "bytes": 3248,
+      "executable": false
+    },
+    "agents/openai.yaml": {
+      "executable": false,
+      "sha256": "23b0d67cd4c909f25642e5449e3068440cb17ee91aa7d060b303d0814cef0378",
+      "bytes": 53
+    },
+    "references/chatcut-jianying.md": {
+      "executable": false,
+      "sha256": "4b38f6945238176ce14f666fa82e42310963db18b719e38e1eb3bbca32cd5cda",
+      "bytes": 4555
+    },
+    "references/reference-video.md": {
+      "executable": false,
+      "sha256": "a5764e75375da08bcb62bd3364ab01ad1cb50585236ceafb8004f89d2beb49a3",
+      "bytes": 2589
+    },
+    "scripts/hybrid_retime.py": {
+      "sha256": "d3e081ab707509354258a9a9bd6e3a677ff81afb08453e3cc85011bb01b6b330",
+      "bytes": 7589,
+      "executable": false
+    },
+    "scripts/test_hybrid_retime.py": {
+      "sha256": "e8e8737f8d9ec4f0a0fadb57c61646b0d5248862ee1df14f200a9ccf8a35976e",
+      "bytes": 2992,
+      "executable": false
+    }
+  },
+  "source_package_preserved": true,
+  "base_version": "0.1.10-trial",
+  "source_candidate_version": "v0.1.6-local.2 + unified-editing-20261020.14.3-shot-boundaries",
+  "automated_validation": {
+    "total": 164,
+    "passed": 161,
+    "skipped_optional": 3
+  },
+  "spoken_usage_count": 86,
+  "sound_edit_validation": {
+    "duration_seconds": 193.916667,
+    "spoken_sentences": 44,
+    "sound_events": 27,
+    "saved_reopened": true,
+    "picture_text_voice_effects_unchanged": true,
+    "fresh_jianying_account_tested": false,
+    "actual_agent_listening": false
+  }
+}
